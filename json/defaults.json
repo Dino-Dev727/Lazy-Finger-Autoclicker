@@ -1,0 +1,11 @@
+{
+  "toggle_key": "f2",
+  "toggle_key_enabled": true,
+  "start_position": [0,0],
+  "start_position_enabled": false,
+  "click_amount": 1,
+  "click_interval_ms": 1000,
+  "max_clicks": 0,
+  "click_button": "left",
+  "topmost": true
+}
